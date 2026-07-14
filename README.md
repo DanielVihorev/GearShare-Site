@@ -4,8 +4,8 @@ Welcome to the GearShare App, a modern web application for automotive profession
 
 
 
-Uploading WhatsApp Video 2026-06-30 at 17.33.55.mp4…
-
+Watch How it works right here:
+(https://youtu.be/jfTlrk1sowM)
 
 
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/a7723b5b-3ec9-4995-b1de-52638ac8dc19" />
